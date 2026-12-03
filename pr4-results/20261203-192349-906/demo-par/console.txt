@@ -1,0 +1,21 @@
+﻿Mode (1 sequential, 2 parallel): N (array size) and g (histogram intervals): k (threads): Even indices (1 console, 2 screen.txt): Thread 1, a[4] = -0.96057442413676075
+Thread 3, a[8] = -0.85393093733198466
+Thread 0, a[0] = 0.53321808866194709
+Thread 2, a[6] = 0.58312989594328268
+Thread 0, a[2] = 0.92573849017575172
+Thread 4, a[10] = 0.26384858801144939
+Thread 5, a[12] = 0.080019191510960042
+Time: 0.001000 s
+List minimum: -0.41924074715389159
+List (0 skip, 1 console, 2 list.txt): Histogram (0 skip, 1 console, 2 histogram.txt): List (descending):
+0.41406946819690016
+0.35573034705468509
+0.26384858801144939
+0.24371430556641438
+0.080019191510960042
+-0.41924074715389159
+Histogram:
+[-1, -0.5) = 2
+[-0.5, 0) = 1
+[0, 0.5) = 5
+[0.5, 1] = 5
